@@ -1,0 +1,579 @@
+*{
+    margin: 0;
+}
+.imgglav{
+width: 90%;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 50px;
+padding: 20px;
+}
+.menu{
+    display: none;
+}
+.ya{
+
+    width: 300px;
+    height: 40px;
+    background-color: #2F2B430A ;
+    border: 1px solid rgb(248, 244, 244);
+    border-radius: 3px 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #2F2B4366;
+}
+.zadat{
+    width: 160px;
+    height: 40px;
+    background-color: #33836E;
+      border-radius: 7px 7px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+}
+
+.zadat2{
+      width: 160px;
+    height: 40px;
+    /* background-color: #eeebeb; */
+      border-radius: 7px 7px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1px solid gray;
+}
+.zadat3{
+      width: 130px;
+    height: 40px;
+    /* background-color: #eeebeb; */
+      border-radius: 7px 7px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1px solid gray;
+}
+.zadat3{
+      width: 130px;
+    height: 40px;
+    /* background-color: #eeebeb; */
+      border-radius: 7px 7px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+}
+
+.imgglav2{
+width: 90%;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 39px;
+padding: 20px;
+}
+.Главная{
+    color: #2F2B4380;
+    margin-left: 90px;
+    padding: 20px;
+}
+.zadat5{
+    width: 200px;
+    height: 40px;
+    background-color: #33836E;
+      border-radius: 7px 7px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    font-size: 15px;
+}
+.imgglav3{
+    width: 90%;
+    display: flex;
+    align-items: center;
+justify-content: center;
+gap: 39px;
+padding: 20px;
+   
+}
+.Горячая h1 {
+font-size: 50px;
+}
+.Горячая p {
+    font-size: 20px;
+}
+.zadat6{
+    display: flex;
+}
+.Горячая{
+    display: flex;
+    flex-direction: column;
+    margin-left: 80px;
+    row-gap: 20px;
+
+}
+.Юридическая{
+    width: 90%;
+    margin-left: 90px;
+    font-size: 20px;
+}
+.Юридическая p{
+    color: #2F2B43B2;
+}
+.imgglav4{
+     width: 90%;
+    margin-left: 90px;
+    font-size: 20px; 
+    margin-top: 50px;
+    color: #140A32;
+}
+.imgglav5{
+width: 90%;
+display: flex;
+margin-left: 90px;
+gap: 40px;
+ margin-top: 30px;
+}
+.По{
+    width: 18%;
+    height: 130px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(206, 199, 199);
+    border-radius: 10px 10px;
+    align-items: start;
+    padding: 15px;
+    row-gap: 10px;
+}
+.Провести{
+    width: 38%;
+    height: 130px;
+    /* background-color: red; */
+    display: flex;
+    border: 1px solid rgb(206, 199, 199);
+    border-radius: 10px 10px;
+    align-items: center;
+    padding: 15px;
+    gap: 10px;
+}
+.imgglav6{
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 90px;
+gap: 40px;
+ margin-top: 30px;
+}
+.imgglav7{
+    width: 90%;
+    /* background-color: red; */
+    display: flex;
+     margin-left: 90px;
+     margin-top: 30px;
+     gap: 0px;
+}
+.Почему{
+    margin-top: 50px;
+    width: 43%;
+    /* background-color: blue; */
+}
+.imgs{
+    margin-top: 50px;
+}
+.Номер{
+    width: 190px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 8px 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 30px;
+
+}
+.Заказать{
+     width: 190px;
+    height: 30px;
+    /* background-color: rgb(229, 255, 0); */
+    border: 1px solid #2F2B4326;
+     border-radius: 8px 8px;
+      display: flex;
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+    padding-top: 15px;
+    color: white;
+    margin-top: 30px;
+    margin-left: 15px;
+}
+.imgglav8{
+    width: 80%;
+    height: 180px;
+    background-color: #33836E;
+    display: flex;
+    margin-left: 90px;
+    justify-content: space-between;
+    padding-top: 25px;
+    border-radius: 20px 20px;
+   
+  
+}
+.линии{
+    color: white;
+      /* row-gap: 25px; */
+      margin-left: 35px;
+      padding-top: 30px;
+}
+.mmm{
+    padding-right: 50px;
+}
+.imgglav9{
+width: 90%;
+display: flex;
+flex-wrap: wrap;
+margin-left: 90px;
+margin-top: 35px;
+gap: 20px;
+}
+.Юрист{
+    width: 510px;
+    height: 230px;
+    /* background-color: red;    */
+    border: 1px solid gray;
+    border-radius: 20px 20px;
+    padding: 20px;
+}
+.Юрист p{
+color: #2F2B43B2;
+margin-top: 15px;
+}
+.Заказать2{
+     width: 190px;
+    height: 30px;
+    background-color: #33836E;
+    border: 1px solid rgb(255, 255, 255);
+     border-radius: 8px 8px;
+      display: flex;
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+    padding-top: 15px;
+    color: white;
+    margin-top: 30px;
+    margin-left: 15px;
+}
+.imgglav10{
+    width: 90%;
+    display: flex;
+    background-color: #2F2B430A;
+    border-radius: 10px 10px;
+    align-items: center;
+    margin-left: 90px;
+    margin-top: 50px;
+
+}
+.Номер2{
+    width: 180px;
+    height: 34px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 8px 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 30px;
+    
+
+}
+.Срочно{
+    width: 90%;
+    /* background-color: aqua; */
+    margin-left: 90px;
+    margin-top: 15px;
+}
+.Показать{
+    width: 100%;
+    height: 40px;
+    background-color: #E0ECE9;
+    color: #33836E;
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 30px;
+    border-radius: 10px 10px;
+}
+.imgglav11{
+width: 90%;
+display: flex;
+margin-left: 90px;
+gap: 50px;
+margin-top: 20px;
+}
+.Хочу{
+    width: 25%;
+    height: 300px;
+    /* background-color: blue;   */
+    align-items: start;
+    font-size: 20px;
+    padding: 25px;
+    border: 1px solid #2F2B4326;
+    border-radius: 10px 10px;
+
+}
+.Хочу1{
+    width: 25%;
+    height: 300px;
+    /* background-color: blue;   */
+    align-items: start;
+    font-size: 20px;
+    padding: 25px;
+    border: 1px solid #2F2B4326;
+    border-radius: 10px 10px;
+
+}
+
+.imgglav12{
+width: 90%;
+display: flex;
+gap: 100px;
+margin-left: 90px;
+margin-top: 30px;
+
+}
+.imgvera{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+}
+.Гурьянова{
+    width: 100%;
+    height:50px;
+    /* background-color: red; */
+    padding: 30px;
+    border-radius: 7px 7px;
+    border: 1px solid #2F2B4326;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+       
+}
+
+.Все{
+    width: 100%;
+    height: 15px;
+    background-color: #E0ECE9;
+    border-radius: 7px 7px;
+    border: 1px solid #2F2B4326;
+    color: #33836E;
+    text-align: center;
+    padding: 20px;
+    margin-left: 280px;
+
+}
+.Гурьяноваglav{
+display: flex;
+flex-direction: column;
+row-gap: 15px;
+}
+.zzz{
+    width: 50%;
+    height: 440px;
+    background-color: #33836E;
+    padding: 20px;
+    border-radius: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    align-items: start;
+}
+.Номер3{
+    width: 120px;
+    height: 30px;
+    background-color: #140A32;
+    border: 1px solid gray;
+    border-radius: 8px 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 30px;
+    text-align: center;
+    padding-top: 15px;
+    
+
+}
+.buttun{
+    margin-left: 500px;
+}
+.Номер4{
+    width: 180px;
+    height: 34px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 8px 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 10px;
+    
+
+}
+.imgglav13{
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 190px;
+    margin-left: 90px;
+    /* background-color: #140A32; */
+    margin-top: 50px;
+    row-gap: 30px;
+
+
+}
+.a1{
+    width: 10%;
+    /* background-color: red; */
+}
+.menu1{
+    display: none;
+}
+@media (max-width:510px) {
+    .menu{
+    display: block;
+    width: 80%;
+    padding-left: 60px;
+    /* background-color: red; */
+}
+.ya{
+    display: none;
+    
+}
+.zadat{
+    display: none;
+   
+}
+.none{
+    display: none;
+   
+}
+.menu1{
+    display: block;
+    width: 60%;
+    /* background-color: red; */
+    padding-right: 60px;
+}
+.mob{
+    display: none;
+}
+.imgglav2{
+    display: none;
+}
+.imgglav3{
+    flex-direction: column-reverse;
+    width: 90%;
+    /* background-color: red; */
+    font-size: 25px;
+    padding: 10px;
+}
+.zadat6{
+     flex-direction: column-reverse;
+    width: 100%;
+    font-size: 20px;
+    
+}
+.Юридическая{
+     flex-direction: column;
+    width: 60%;
+    /* font-size: 15px; */
+    /* background-color: red; */
+    padding: 30px;
+   
+}
+.zadat5{
+    
+    
+    background-color: blue;
+  
+}
+.imgglav4{
+     flex-direction: column-reverse;
+    width: 80%;
+  
+    
+}
+.imgglav5{
+     flex-direction: column-reverse;
+    width: 80%; 
+    /* background-color: blue; */
+}
+.По{
+    width: 80%;
+    height: 150px;
+    
+}
+.Провести{
+    flex-direction: column-reverse;
+    width:80%;
+    margin-top: 25px;
+    /* background-color: red; */
+}
+.imgglav7{
+    flex-direction: column-reverse;
+    width: 80%;
+    /* background-color: red; */
+}
+.imgss{
+   width: 80%;
+}
+.Почему{
+    width: 100%;
+   
+}
+  
+.Номер{
+    width: 80%;
+    /* background-color: red; */
+} 
+.линии{
+    flex-direction: column-reverse;
+    font-size: 15px;
+    width: 100%;
+    /* background-color: red; */
+}
+.Телефон{
+    font-size: 15px;
+    width: 100%;
+}
+
+.Заказать2{
+    display: none;
+}
+.ud{
+    display: none;
+   
+}
+.Хочу{
+    
+   display: none;
+}
+.Хочу1{
+    display: block;
+    width: 80%;
+
+}
+.zzz{
+     display: none;
+}
+.Все{
+    display: none;
+}
+.imgglav13{
+    /* flex-direction: column-reverse; */
+    width: 80%;
+    font-size: 15px;
+    /* background-color: red; */
+}
